@@ -1,4 +1,4 @@
-# StockMixer on Nifty 50 stocks: before, during and after COVID
+# StockMixer on Nifty 50 Stocks: Before, During & After COVID-19
 
 Code for my Master's thesis "Evaluating StockMixer for Stock Ranking on the Nifty 50 Before, During and After COVID-19: A Comparison with ARIMA and LSTM", Saravanan Ganesan, Gisma University of Applied Sciences, 2026.
 
