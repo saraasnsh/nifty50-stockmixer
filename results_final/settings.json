@@ -1,0 +1,96 @@
+{
+ "quick_test": false,
+ "corrected": [
+  "TRENT.NS"
+ ],
+ "start": "2013-10-01",
+ "end_exclusive": "2026-12-14",
+ "last_day": "2026-12-11",
+ "stocks": [
+  "ADANIPORTS.NS",
+  "APOLLOHOSP.NS",
+  "ASIANPAINT.NS",
+  "AXISBANK.NS",
+  "BAJAJ-AUTO.NS",
+  "BAJFINANCE.NS",
+  "BAJAJFINSV.NS",
+  "BEL.NS",
+  "BHARTIARTL.NS",
+  "CIPLA.NS",
+  "COALINDIA.NS",
+  "DRREDDY.NS",
+  "EICHERMOT.NS",
+  "GRASIM.NS",
+  "HCLTECH.NS",
+  "HDFCBANK.NS",
+  "HINDALCO.NS",
+  "HINDUNILVR.NS",
+  "ICICIBANK.NS",
+  "INFY.NS",
+  "ITC.NS",
+  "JSWSTEEL.NS",
+  "KOTAKBANK.NS",
+  "LT.NS",
+  "M&M.NS",
+  "MARUTI.NS",
+  "NESTLEIND.NS",
+  "NTPC.NS",
+  "ONGC.NS",
+  "POWERGRID.NS",
+  "RELIANCE.NS",
+  "SBIN.NS",
+  "SHRIRAMFIN.NS",
+  "SUNPHARMA.NS",
+  "TCS.NS",
+  "TATACONSUM.NS",
+  "TATASTEEL.NS",
+  "TECHM.NS",
+  "TITAN.NS",
+  "TRENT.NS",
+  "ULTRACEMCO.NS"
+ ],
+ "seeds": [
+  42,
+  43,
+  44,
+  45,
+  46
+ ],
+ "epochs": 25,
+ "train_years": 3,
+ "val_days": 126,
+ "test_months": 6,
+ "alpha": 0.1,
+ "costs_bps": [
+  0,
+  5,
+  15
+ ],
+ "regimes": {
+  "Pre-COVID": [
+   "2017-01-01",
+   "2019-12-31"
+  ],
+  "COVID": [
+   "2020-01-01",
+   "2022-12-31"
+  ],
+  "Post-COVID": [
+   "2023-01-01",
+   "2026-12-13"
+  ]
+ },
+ "non_stock": [
+  "Nifty index",
+  "India VIX",
+  "Brent oil",
+  "USD/INR",
+  "S&P 500",
+  "US 10y yield",
+  "India VIX level"
+ ],
+ "python": "3.13.18",
+ "torch": "2.14.1+cu130",
+ "pandas": "2.2.3",
+ "numpy": "2.4.6"
+}

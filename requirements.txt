@@ -1,0 +1,8 @@
+# Python 3.13.18
+yfinance==0.2.66
+torch==2.14.1
+pandas==2.2.3
+numpy==2.4.6
+scipy
+statsmodels
+matplotlib

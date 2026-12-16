@@ -1,0 +1,8 @@
+Model,Input features,Parameters,Lookback,Hidden size,Market size m,Time scales,Dropout,Optimiser,Learning rate,Batch,Max epochs,Early-stopping patience,Ranking-loss weight,Seeds
+LSTM,5,18241,16,64,,,,Adam,0.001,32,25,5,0.1,"[42, 43, 44, 45, 46]"
+StockMixer,5,10712,16,64,8,"(1, 2, 4)",0.1,Adam,0.001,32,25,5,0.1,"[42, 43, 44, 45, 46]"
+LSTM + Macro,12,20033,16,64,,,,Adam,0.001,32,25,5,0.1,"[42, 43, 44, 45, 46]"
+StockMixer + Macro,12,23564,16,64,8,"(1, 2, 4)",0.1,Adam,0.001,32,25,5,0.1,"[42, 43, 44, 45, 46]"
+w/o Indicator Mixing,5,10642,16,64,8,"(1, 2, 4)",,Adam,0.001,32,25,5,0.1,"[42, 43, 44, 45, 46]"
+w/o Time Mixing,5,6170,16,64,8,none,0.1,Adam,0.001,32,25,5,0.1,"[42, 43, 44, 45, 46]"
+w/o Stock Mixing,5,9861,16,64,,"(1, 2, 4)",0.1,Adam,0.001,32,25,5,0.1,"[42, 43, 44, 45, 46]"
